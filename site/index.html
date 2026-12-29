@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leap Cycle Register — Gregorian arithmetic</title>
+<meta name="description" content="Explore mathematical Gregorian dates and a 400-year leap cycle.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/leap-cycle-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to calendar bench</a>
+<header><span>LEAP CYCLE / REGISTER</span><span>PERPETUAL CALENDAR · PLATE 400</span></header>
+<main><section class="intro"><div><p class="label">THE ARITHMETIC OF A REPEATING YEAR</p>
+<h1>Every fourth.<br>Except the rule.</h1>
+<p>Explore the Gregorian rule, month layout and 400-year leap cycle from 1600–2399. All dates are mathematical proleptic Gregorian examples, not regional historical calendars, time zones or real event planning.</p></div>
+<img src="./art/register.svg" alt="Original perpetual calendar wheel illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED MONTH / SUNDAY FIRST</p>
+<h2 id="month-title"></h2><table class="calendar"><caption>Applied date, 42 chronological grid positions</caption>
+<thead><tr><th scope="col">Sun</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th></tr></thead>
+<tbody id="cells"></tbody></table>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED 400-YEAR CYCLE / CHRONOLOGICAL</p>
+<p id="cycle-receipt"></p><div class="cyclewrap" tabindex="0" role="region" aria-label="Scrollable 400-year leap cycle">
+<div id="cycle" class="cycle" role="img" aria-label="400 years, leap years in orange and selected year outlined"></div></div>
+<p>Orange marks leap years. The outlined square is the selected applied year. The textual receipt identifies all counts and selected offset.</p></section>
+<aside><p class="label">MATHEMATICAL DATE CONTROL / DRAFT</p>
+<label for="year">Year (1600–2399)</label><input id="year" type="number" min="1600" max="2399" step="1" value="2024">
+<label for="month">Month</label><select id="month"></select>
+<label for="day">Day <span id="day-limit"></span></label><input id="day" type="number" min="1" max="29" step="1" value="29">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>February specimens</h2><div class="presets" id="presets"></div>
+<p>Year and month changes clamp the existing day when necessary. Invalid or incomplete typed values cannot be applied. The displayed calendar does not follow current time.</p>
+</aside></div>
+<section class="notes"><h2>Read the rule</h2><p>Reference: <a href="https://aa.usno.navy.mil/faq/leap_years">US Naval Observatory leap years</a> and <a href="https://aa.usno.navy.mil/faq/calendars">calendar definitions</a>. Years divisible by four are leap years except century years not divisible by 400. This produces 97 leap years and 146097 days in a full 400-year cycle, a whole number of weeks.</p></section>
+</main><footer>Independent calendar arithmetic · not a planner · no real dates collected</footer><script type="module" src="./app.mjs"></script></body></html>
