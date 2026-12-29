@@ -1,0 +1,3 @@
+# Accessibility
+
+Native numeric inputs, select and buttons support keyboard and touch. Visible labels, day bound, status, separate draft/applied receipts and disabled invalid Apply make the state explicit. The month is a semantic table with weekday headers, caption and selected cell aria-current=date. The 400-year visual is supplemental, with textual interval, leap/common totals and selected offset; the locally scrollable cycle region is keyboard focusable. Responsive layout uses zero-minimum grid tracks and compact mobile weekday headings, no moving parts, flashing or audio. Browser fixture covers narrow and wide widths and reduced-motion settings, not formal accessibility certification.
