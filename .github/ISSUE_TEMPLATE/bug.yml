@@ -1,0 +1,16 @@
+name: Calendar arithmetic or layout discrepancy
+description: Report a synthetic mathematical date problem
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: date
+    attributes:
+      label: Mathematical year, month, day and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual calendar cells, browser and viewport
+    validations:
+      required: true
